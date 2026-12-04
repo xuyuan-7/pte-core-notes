@@ -550,3 +550,13 @@ Best regards,<br />Alex
 3. 3分钟：检查三项要求、语法、拼写、词数和语气。
 
 > 模板是练习框架，不是官方高分保证。
+>
+> 考前待练：
+> move furniture
+> birthday reservation
+> sports club
+> energy saving
+> birthday invitation
+> lost bag
+> apartment light
+> apartment problems
