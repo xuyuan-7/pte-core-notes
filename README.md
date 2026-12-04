@@ -2,6 +2,12 @@
 
 从 Notion 整理的 PTE Core 复习资料。
 
+## 最新复习入口
+
+- [⭐ 12/04 考前复习合集：近期搭配、语法、听力口语和模板](./notes/final-review-2026-12-04.md)
+
+## 完整资料
+
 - [🔥 YNWAC｜42天核心题强化冲刺（分题型2–4轮）](./notes/42-day-plan.md)
 - [📘 PTE Core｜语法总表](./notes/grammar-reference.md)
 - [📚 PTE Core｜生词与固定搭配唯一总表](./notes/vocabulary-and-collocations.md)
