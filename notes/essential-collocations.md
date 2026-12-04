@@ -32,3 +32,13 @@
 - Students can learn at their own pace. 学生可以按照自己的节奏学习。
 
 来源：PTE Core｜生词与固定搭配唯一总表。本页为精选复习清单，详细错因及复测仍保留在总表。
+
+## 12/03｜反复遗忘词汇
+
+| 英文 | 中文 |
+| --- | --- |
+| ⭐ burgeon | 迅速增长、蓬勃发展 |
+| a burgeoning industry | 蓬勃发展的产业 |
+| a burgeoning market | 迅速扩张的市场 |
+
+来源：2026-12-03｜FIB今日词汇与搭配总记录。
